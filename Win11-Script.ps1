@@ -202,7 +202,7 @@ Function InstallRemoteTools {
 		{
       		New-Item -ItemType Directory -Force -Path $path
 		}
-	curl -Uri "https://www.elkom-plan.de/storage/downloads/ELKOM-PLAN Teamviewer.exe" -OutFile "C:\_Programme\Teamviewer ELKOM-PLAN.exe"
+	curl -Uri "https://www.elkom-plan.de/storage/downloads/TeamViewerQS.exe" -OutFile "C:\_Programme\TeamViewerQS ELKOM-PLAN.exe"
 	cp "C:\_Programme\Teamviewer ELKOM-PLAN.exe" "C:\Users\Public\Desktop\"
 
 
